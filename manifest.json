@@ -1,0 +1,9 @@
+{
+  "id": "notidian",
+  "name": "Notidian",
+  "version": "0.1.2",
+  "minAppVersion": "1.15.1",
+  "description": "Open folders as pages, arrange files in the explorer, and work with nested notes and text search.",
+  "author": "Notidian",
+  "isDesktopOnly": true
+}
