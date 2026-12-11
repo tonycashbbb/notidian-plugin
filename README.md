@@ -1,6 +1,6 @@
 # Notidian
 
-Notidian adds folder pages, manual file ordering, nested page links, and text search to Obsidian on desktop. Notidian 0.1.2 is a free beta and requires no account or activation.
+Notidian adds folder pages, manual file ordering, nested page links, and text search to Obsidian on desktop. Notidian 0.1.3 is a free beta and requires no account or activation.
 
 ## Use Notidian
 
@@ -21,4 +21,4 @@ When switching from an earlier development build, Notidian copies its settings a
 
 Notidian runs locally and accesses only the current vault. It uses no remote service or telemetry. The source code is maintained in a private repository. This repository contains the manifest and the files Obsidian uses to install the plugin.
 
-Use of the free 0.1.2 release is covered by the [Notidian license](LICENSE).
+Use of the free 0.1.2 and 0.1.3 releases is covered by the [Notidian license](LICENSE).
