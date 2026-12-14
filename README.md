@@ -1,6 +1,6 @@
 # Notidian
 
-Notidian adds folder pages, manual file ordering, nested page links, and text search to Obsidian on desktop. Notidian 0.1.4 is a free beta and requires no account or activation.
+Notidian adds folder pages, manual file ordering, nested page links, and text search to Obsidian on desktop. Notidian 0.1.5 is a free beta and requires no account or activation.
 
 ## Use Notidian
 
